@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c54gi6torm7p8"]
+
+[ext_resource type="Script" uid="uid://b78pertbt10ko" path="res://scripts/machine.gd" id="1_73k52"]
+[ext_resource type="Texture2D" uid="uid://k4rvae6ugbrq" path="res://sprites/wheel and hexandson hi with green.png" id="2_73k52"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73k52"]
+atlas = ExtResource("2_73k52")
+region = Rect2(0, 0, 971, 898)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l3bu8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_73k52")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Machine" type="Node2D" unique_id=975969944]
+script = ExtResource("1_73k52")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=659803205]
+z_index = 1
+position = Vector2(49, 49)
+scale = Vector2(0.061553597, 0.061553597)
+sprite_frames = SubResource("SpriteFrames_l3bu8")
+animation = &"idle"
+autoplay = "idle"

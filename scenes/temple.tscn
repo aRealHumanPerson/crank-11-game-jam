@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://boctq6t7lsw84"]
+
+[ext_resource type="Script" uid="uid://cqhje7mc10xmm" path="res://scripts/temple.gd" id="1_0u0yr"]
+[ext_resource type="Texture2D" uid="uid://dq4u0pevlrggs" path="res://sprites/tihmple of kool air.png" id="2_0u0yr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kyh5s"]
+atlas = ExtResource("2_0u0yr")
+region = Rect2(0, 0, 894, 942)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l3bu8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kyh5s")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Temple" type="Node2D" unique_id=975969944]
+position = Vector2(49, 49)
+script = ExtResource("1_0u0yr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1923273516]
+position = Vector2(0, 49)
+scale = Vector2(0.12335012, 0.123350106)
+sprite_frames = SubResource("SpriteFrames_l3bu8")
+animation = &"idle"

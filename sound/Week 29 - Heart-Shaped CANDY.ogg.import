@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://7wlnte00calr"
+path="res://.godot/imported/Week 29 - Heart-Shaped CANDY.ogg-7a4285e5b604511cc8592978fe44449e.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Week 29 - Heart-Shaped CANDY.ogg"
+dest_files=["res://.godot/imported/Week 29 - Heart-Shaped CANDY.ogg-7a4285e5b604511cc8592978fe44449e.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

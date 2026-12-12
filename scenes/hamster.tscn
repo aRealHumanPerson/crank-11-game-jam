@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cphjblvysdbpx"]
+
+[ext_resource type="Script" uid="uid://blkbxqp2ia46a" path="res://scripts/hamster.gd" id="1_apgft"]
+[ext_resource type="Texture2D" uid="uid://b2cr6kvspvo15" path="res://sprites/hamper weel BlueSR.png.png" id="2_apgft"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tpwgc"]
+atlas = ExtResource("2_apgft")
+region = Rect2(0, 0, 403, 377)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vfxu"]
+atlas = ExtResource("2_apgft")
+region = Rect2(403, 0, 403, 377)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eh6ys"]
+atlas = ExtResource("2_apgft")
+region = Rect2(806, 0, 403, 377)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qvwhv"]
+atlas = ExtResource("2_apgft")
+region = Rect2(1209, 0, 403, 377)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qopqs"]
+atlas = ExtResource("2_apgft")
+region = Rect2(1612, 0, 403, 377)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l3bu8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tpwgc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vfxu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eh6ys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qvwhv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qopqs")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Hamster" type="Node2D" unique_id=975969944]
+script = ExtResource("1_apgft")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=320875577]
+position = Vector2(49, 49)
+scale = Vector2(0.1897878, 0.1897878)
+sprite_frames = SubResource("SpriteFrames_l3bu8")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.6671148

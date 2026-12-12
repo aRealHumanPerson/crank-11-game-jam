@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dfo0wh0m24qiy"]
+
+[ext_resource type="Script" uid="uid://mbhcoel6py2i" path="res://scripts/tornado.gd" id="1_shahy"]
+[ext_resource type="Texture2D" uid="uid://cktoo65s3x6ri" path="res://sprites/turnurder.png" id="2_shahy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3gxx4"]
+atlas = ExtResource("2_shahy")
+region = Rect2(0, 0, 372, 616)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l3bu8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3gxx4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Tornado" type="Node2D" unique_id=975969944]
+script = ExtResource("1_shahy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1638858749]
+position = Vector2(49, 49)
+scale = Vector2(0.13763441, 0.13763441)
+sprite_frames = SubResource("SpriteFrames_l3bu8")
+animation = &"idle"

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bn4eijuprerfb"]
+
+[ext_resource type="Script" uid="uid://dmviknw2map7s" path="res://scripts/item.gd" id="1_4gq7n"]
+
+[node name="Item" type="Button" unique_id=181667161]
+custom_minimum_size = Vector2(50, 50)
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_4gq7n")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1813748400]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=1612399647]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

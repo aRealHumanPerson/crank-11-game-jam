@@ -1,0 +1,1176 @@
+[gd_scene format=3 uid="uid://duhwm7m5hc506"]
+
+[ext_resource type="Texture2D" uid="uid://cqhwgl17hvm8k" path="res://sprites/ui/scrollBarBG.png" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://7dyvopdaoynq" path="res://sprites/ui/scrollBarUpgrades.png" id="2_yqjtg"]
+[ext_resource type="Script" uid="uid://ddl1xseud5fsi" path="res://scripts/turningStrength.gd" id="3_iywne"]
+[ext_resource type="Script" uid="uid://7fi8cqy5mvie" path="res://scripts/crank.gd" id="3_lbhrr"]
+[ext_resource type="Texture2D" uid="uid://widycer2qm5c" path="res://sprites/crankMain.png" id="3_lnu2h"]
+[ext_resource type="Script" uid="uid://d367b733ssqdx" path="res://scripts/engineer_upgrade.gd" id="4_gee14"]
+[ext_resource type="Script" uid="uid://ljp040q25h38" path="res://scripts/machines_upgrade.gd" id="5_kvpfn"]
+[ext_resource type="Script" uid="uid://c6m441awu5qh6" path="res://scenes/hamster_upgrade.gd" id="6_1kice"]
+[ext_resource type="Texture2D" uid="uid://c7w55rgsvnpnx" path="res://sprites/Effect_SmallHit_1_516x463.png" id="6_p57ef"]
+[ext_resource type="Script" uid="uid://dsfwiawq0nmns" path="res://scenes/temple_upgrade.gd" id="6_ssvqc"]
+[ext_resource type="Script" uid="uid://c0xbcentt3wd7" path="res://scripts/tornado_upgrade.gd" id="7_264po"]
+[ext_resource type="PackedScene" uid="uid://bn4eijuprerfb" path="res://scenes/item.tscn" id="7_rysoc"]
+[ext_resource type="Texture2D" uid="uid://cx7f7w40dose5" path="res://sprites/numbers 1-11.png" id="7_u5sy4"]
+[ext_resource type="Script" uid="uid://x3pf1iv2euj5" path="res://scripts/hole_upgrade.gd" id="9_5newe"]
+[ext_resource type="Texture2D" uid="uid://6kim2uebwo8p" path="res://sprites/mohit 11 ticks thingy.png" id="9_vtaks"]
+[ext_resource type="Script" uid="uid://dsealbvqxpmw7" path="res://scripts/cat_bread_upgrade.gd" id="10_37s47"]
+[ext_resource type="Texture2D" uid="uid://d3dke26c3bybf" path="res://sprites/please no more pixel alignement.png" id="11_kvuet"]
+[ext_resource type="Texture2D" uid="uid://dgdraastngvhs" path="res://sprites/cropped to perfection.png" id="11_trtic"]
+[ext_resource type="Texture2D" uid="uid://cd5hmvfrod5k6" path="res://sprites/Background.png" id="13_rysoc"]
+[ext_resource type="Script" uid="uid://ducc4i3m6h5fu" path="res://scripts/ui_upgrade_box.gd" id="14_trtic"]
+[ext_resource type="Texture2D" uid="uid://d1w2ym61ay6yc" path="res://sprites/the entirety of hollow knight+silksong+deltarune+gta6+red dead redemption 2 in 8.53 kb.png" id="16_ca42v"]
+[ext_resource type="AudioStream" uid="uid://7wlnte00calr" path="res://sound/Week 29 - Heart-Shaped CANDY.ogg" id="22_37s47"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vtaks"]
+bg_color = Color(0, 0, 0, 0.88235295)
+
+[sub_resource type="Animation" id="Animation_u5sy4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureButton:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-5.145231]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("comboBar:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_gee14"]
+resource_name = "Turning"
+length = 18.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureButton:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 18),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-5.145231, -4.747295565424577, -4.26907535037813, -3.855432317655474, -3.392920065876977, -2.9722957161463435, -2.3701571242083, -1.9373154697137056, -1.452113937659282, -1.019272283164688, -0.5201081170943104, 0.0, -5.145231]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("comboBar:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 18),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0tnpc"]
+_data = {
+&"RESET": SubResource("Animation_u5sy4"),
+&"Turning": SubResource("Animation_gee14")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qouja"]
+atlas = ExtResource("7_u5sy4")
+region = Rect2(0, 0, 1398, 1269)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_18t05"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qouja")
+}],
+"loop": 1,
+"name": &"11",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_suyxu"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(0, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5sy4"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(516, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gee14"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(1032, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tnpc"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(1548, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vtaks"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(2064, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvpfn"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(2580, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dinhu"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(3096, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvuet"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(3612, 0, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trtic"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(0, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ir15t"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(516, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ca42v"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(1032, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rysoc"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(1548, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssvqc"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(2064, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_264po"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(2580, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1kice"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(3096, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5newe"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(3612, 463, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_37s47"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(0, 926, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bt5mj"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(516, 926, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e1j6l"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(1032, 926, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pl11u"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(1548, 926, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhx41"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(2064, 926, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnb83"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(2580, 926, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sww3w"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(3096, 926, 516, 463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgl2t"]
+atlas = ExtResource("6_p57ef")
+region = Rect2(4128, 926, 516, 463)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qouja"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_suyxu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5sy4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5sy4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5sy4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5sy4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gee14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tnpc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vtaks")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kvpfn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dinhu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kvuet")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trtic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ir15t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ca42v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rysoc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ssvqc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_264po")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kice")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5newe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_37s47")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bt5mj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e1j6l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pl11u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bhx41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnb83")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sww3w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgl2t")
+}],
+"loop": 0,
+"name": &"Explosion",
+"speed": 60.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8j3a"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(0, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ms3bu"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(59, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ixpq"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(118, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bk1p3"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(177, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n8ral"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(236, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yd4ix"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(295, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66xif"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(354, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnuda"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(413, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0rmfi"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(472, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xbak0"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(531, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3x28f"]
+atlas = ExtResource("11_kvuet")
+region = Rect2(590, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l6q63"]
+atlas = ExtResource("11_trtic")
+region = Rect2(0, 0, 121, 516)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wljb1"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(0, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2yb1"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(102, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_js0lu"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(204, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gxtfn"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(306, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_twgab"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(408, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_02fa5"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(510, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nepv3"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(612, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7025r"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(714, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4url"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(816, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ool0"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(918, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pr1ej"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(1020, 0, 102, 539)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05nbr"]
+atlas = ExtResource("9_vtaks")
+region = Rect2(1122, 0, 102, 539)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_trtic"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0sl42"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(0, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oaba0"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(59, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_458eo"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(118, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h3rex"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(177, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fedci"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(236, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qswn"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(295, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rm0al"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(354, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4re6"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(413, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pf7vy"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(472, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o8ni1"]
+atlas = SubResource("CompressedTexture2D_trtic")
+region = Rect2(531, 0, 59, 401)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3hbvx"]
+atlas = ExtResource("11_trtic")
+region = Rect2(0, 0, 121, 516)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x8nbx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8j3a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ms3bu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ixpq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bk1p3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n8ral")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yd4ix")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66xif")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bnuda")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0rmfi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xbak0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3x28f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l6q63")
+}],
+"loop": 1,
+"name": &"barGoingUp",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wljb1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v2yb1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_js0lu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gxtfn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_twgab")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_02fa5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nepv3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7025r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4url")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ool0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pr1ej")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_05nbr")
+}],
+"loop": 1,
+"name": &"noideawhatthisisdoinghere",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0sl42")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oaba0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_458eo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h3rex")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fedci")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qswn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rm0al")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4re6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pf7vy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o8ni1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o8ni1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3hbvx")
+}],
+"loop": 1,
+"name": &"whatisthisdoinghereeither?",
+"speed": 5.0
+}]
+
+[sub_resource type="GDScript" id="GDScript_ir15t"]
+script/source = "extends ScrollContainer
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="Game" type="Node2D" unique_id=1095361437]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=494555184]
+
+[node name="Scrollbar" type="Node2D" parent="." unique_id=850336291]
+
+[node name="Sprite2D" type="Sprite2D" parent="Scrollbar" unique_id=782319030]
+position = Vector2(395.00003, -0.06398082)
+scale = Vector2(0.56906074, 1.5505453)
+texture = ExtResource("1_uwrxv")
+
+[node name="UI" type="Control" parent="Scrollbar" unique_id=622894404]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="UpgradesLabel" type="Label" parent="Scrollbar/UI" unique_id=94271819]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 6.125
+anchor_top = 2.925
+anchor_right = 6.125
+anchor_bottom = 2.925
+offset_left = 62.0
+offset_top = -399.0
+offset_right = 247.0
+offset_bottom = -344.0
+theme_override_font_sizes/font_size = 40
+text = "Upgrades"
+metadata/_edit_use_anchors_ = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Scrollbar/UI" unique_id=1414038309]
+layout_mode = 0
+offset_left = 237.0
+offset_top = -217.0
+offset_right = 552.0
+offset_bottom = 99.0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Scrollbar/UI/ScrollContainer" unique_id=857393919]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="turningStrength" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=1729167858]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength" unique_id=1499908917]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Wrenches"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength" unique_id=722201367]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Per click 1 -> 2"
+autowrap_mode = 1
+
+[node name="strengthUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength" unique_id=175060057]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+script = ExtResource("3_iywne")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength" unique_id=1634432535]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 23.0
+offset_right = 221.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "10"
+
+[node name="engineerAmount" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=1110793268]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount" unique_id=1261146251]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Engineers"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount" unique_id=420800824]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Engineers 0 -> 1"
+autowrap_mode = 1
+
+[node name="engineerUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount" unique_id=1755967164]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+script = ExtResource("4_gee14")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount" unique_id=1435734686]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 23.0
+offset_right = 221.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "30"
+
+[node name="machine" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=1916208985]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/machine" unique_id=559452319]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Machines"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/machine" unique_id=1100802388]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Per click 1 -> 2"
+autowrap_mode = 1
+
+[node name="machinesUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/machine" unique_id=361642613]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+script = ExtResource("5_kvpfn")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/machine" unique_id=1163461496]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 23.0
+offset_right = 221.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "70"
+
+[node name="Hamster" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=895050488]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Hamster" unique_id=809572296]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Hamsters"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Hamster" unique_id=1008632942]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Amount of hamsters 0 -> 1"
+autowrap_mode = 1
+
+[node name="hamsterUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Hamster" unique_id=1134367958]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+tooltip_text = "Trap hamsters in wheels to turn cranks for you.
+Your hamsters have turned 0 cranks so far."
+script = ExtResource("6_1kice")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Hamster" unique_id=1396682828]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 23.0
+offset_right = 221.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "10"
+
+[node name="Temple" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=389588991]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Temple" unique_id=1216126047]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Temples"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Temple" unique_id=1185707461]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Amount of temples 0 -> 1"
+autowrap_mode = 1
+
+[node name="templesUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Temple" unique_id=914433014]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+tooltip_text = "Pray to the dial gods for assistance.
+You have gained 0 cranks from the gods."
+script = ExtResource("6_ssvqc")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Temple" unique_id=750456665]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 23.0
+offset_right = 221.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "10"
+
+[node name="Tornado" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=1072754099]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Tornado" unique_id=325682941]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Tornadoes"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Tornado" unique_id=1095871615]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Amount of tornadoes 0 -> 1"
+autowrap_mode = 1
+
+[node name="tornadoUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Tornado" unique_id=1316125232]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+tooltip_text = "Harness the power of natural disasters to turn cranks quicker.
+Your tornadoes have spun 0 cranks so far."
+script = ExtResource("7_264po")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/Tornado" unique_id=139762396]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 23.0
+offset_right = 221.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "10"
+
+[node name="BlackHole" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=574843676]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/BlackHole" unique_id=1554339183]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Black holes"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/BlackHole" unique_id=312039578]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Amount of black holes 0 -> 1"
+autowrap_mode = 1
+
+[node name="holeUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/BlackHole" unique_id=2090920550]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+tooltip_text = "Harness the power of the cosmos to further your turning prowess.
+Your black holes have turned 0 cranks so far."
+script = ExtResource("9_5newe")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/BlackHole" unique_id=1475960930]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 23.0
+offset_right = 205.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "10"
+
+[node name="cat+Bread" type="TextureRect" parent="Scrollbar/UI/ScrollContainer/VBoxContainer" unique_id=2063379308]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/cat+Bread" unique_id=683342553]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 28.0
+offset_right = 218.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Cat and bread"
+autowrap_mode = 1
+
+[node name="Amount" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/cat+Bread" unique_id=1891618938]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 61.0
+offset_right = 293.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "Amount of cat paradoxes 0 -> 1"
+autowrap_mode = 1
+
+[node name="catBreadUpgrade" type="Button" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/cat+Bread" unique_id=1465990298]
+self_modulate = Color(0.99607843, 1, 1, 0.2)
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 99.0
+tooltip_text = "Uses the ancient knowledge that a cat lands on it's feet and
+buttered toast lands on the butter side to create a 
+turning paradox that produces infinite energy.
+Your cat paradoxes have turned 0 cranks so far."
+script = ExtResource("10_37s47")
+
+[node name="Cost" type="Label" parent="Scrollbar/UI/ScrollContainer/VBoxContainer/cat+Bread" unique_id=1242939731]
+layout_mode = 0
+offset_left = 188.0
+offset_top = 28.0
+offset_right = 228.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 23
+text = "10"
+
+[node name="Info hovers" type="Node" parent="." unique_id=1613479711]
+
+[node name="info hover (Turning strength)" type="Label" parent="Info hovers" unique_id=804710815]
+visible = false
+z_index = 900
+offset_left = -82.0
+offset_top = -194.0
+offset_right = 230.0
+offset_bottom = -142.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_vtaks")
+text = "Work out to increase your hand muscles.
+You have gained 0 cranks from clicking."
+horizontal_alignment = 1
+
+[node name="info hover (Engineer amount)" type="Label" parent="Info hovers" unique_id=1513431172]
+visible = false
+z_index = 900
+offset_left = -82.0
+offset_top = -93.0
+offset_right = 233.0
+offset_bottom = -41.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_vtaks")
+text = "Hire engineers to turn cranks for you.
+Your engineers have turned 0 cranks so far."
+horizontal_alignment = 1
+
+[node name="info hover (Machines amount)" type="Label" parent="Info hovers" unique_id=27470570]
+visible = false
+z_index = 900
+offset_left = -82.0
+offset_top = 9.0
+offset_right = 233.0
+offset_bottom = 81.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_vtaks")
+text = "Buy machines to automatically turn cranks.
+Your machines have turned 0 cranks so far."
+horizontal_alignment = 1
+
+[node name="Crank" type="Node2D" parent="." unique_id=1807809030]
+position = Vector2(-457, -343)
+script = ExtResource("3_lbhrr")
+
+[node name="Label" type="Label" parent="Crank" unique_id=618323858]
+offset_left = -80.0
+offset_top = 21.0
+offset_right = 41.0
+offset_bottom = 63.0
+theme_override_font_sizes/font_size = 30
+text = "0"
+
+[node name="TextureButton" type="TextureButton" parent="Crank" unique_id=202982095]
+z_index = 1
+offset_left = 267.0
+offset_top = 268.99997
+offset_right = 467.0
+offset_bottom = 468.99997
+rotation = -5.145231
+pivot_offset_ratio = Vector2(0.5, 0.45)
+texture_normal = ExtResource("3_lnu2h")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Crank/TextureButton" unique_id=1967317780]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_0tnpc")
+speed_scale = 30.0
+
+[node name="crankNumbers" type="AnimatedSprite2D" parent="Crank" unique_id=1105386759]
+position = Vector2(364, 359)
+scale = Vector2(0.21855159, 0.21679406)
+sprite_frames = SubResource("SpriteFrames_18t05")
+animation = &"11"
+autoplay = "11"
+
+[node name="Explosion+reveal" type="AnimatedSprite2D" parent="Crank" unique_id=2037793700]
+position = Vector2(457, 469)
+scale = Vector2(0.29217207, 0.28982252)
+sprite_frames = SubResource("SpriteFrames_qouja")
+animation = &"Explosion"
+
+[node name="comboBar" type="AnimatedSprite2D" parent="Crank" unique_id=1999373009]
+position = Vector2(598, 334)
+sprite_frames = SubResource("SpriteFrames_x8nbx")
+animation = &"barGoingUp"
+
+[node name="Background" type="Sprite2D" parent="Crank" unique_id=340149678]
+z_index = -1
+position = Vector2(458, 293.74997)
+scale = Vector2(0.3, 0.34282407)
+texture = ExtResource("13_rysoc")
+
+[node name="uiUpgradeBox" type="Control" parent="." unique_id=360012867]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_trtic")
+item_scene = ExtResource("7_rysoc")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="uiUpgradeBox" unique_id=1364691985]
+layout_mode = 0
+offset_left = 235.0
+offset_top = 105.0
+offset_right = 563.0
+offset_bottom = 282.0
+script = SubResource("GDScript_ir15t")
+
+[node name="boxUpgrades" type="GridContainer" parent="uiUpgradeBox/ScrollContainer" unique_id=22522997]
+layout_mode = 2
+columns = 6
+
+[node name="currencySymbol" type="Sprite2D" parent="." unique_id=1642162861]
+position = Vector2(-555, -299)
+rotation = -0.28099802
+scale = Vector2(0.1681967, 0.16819668)
+texture = ExtResource("16_ca42v")
+
+[node name="autoBuildings" type="ScrollContainer" parent="." unique_id=1221632207]
+offset_left = -561.0
+offset_top = -245.0
+offset_right = -253.0
+offset_bottom = 304.0
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="autoBuildings" unique_id=1945174800]
+layout_mode = 2
+
+[node name="engineerGrid" type="GridContainer" parent="autoBuildings/VBoxContainer" unique_id=1446301132]
+layout_mode = 2
+theme_override_constants/h_separation = -45
+theme_override_constants/v_separation = -30
+columns = 8
+
+[node name="machineGrid" type="GridContainer" parent="autoBuildings/VBoxContainer" unique_id=1096893554]
+layout_mode = 2
+theme_override_constants/h_separation = -45
+theme_override_constants/v_separation = -30
+columns = 8
+
+[node name="hamsterGrid" type="GridContainer" parent="autoBuildings/VBoxContainer" unique_id=1210968706]
+layout_mode = 2
+columns = 4
+
+[node name="templeGrid" type="GridContainer" parent="autoBuildings/VBoxContainer" unique_id=1425467451]
+layout_mode = 2
+theme_override_constants/h_separation = -35
+columns = 6
+
+[node name="tornadoGrid" type="GridContainer" parent="autoBuildings/VBoxContainer" unique_id=1936656545]
+layout_mode = 2
+theme_override_constants/h_separation = -35
+theme_override_constants/v_separation = -20
+columns = 7
+
+[node name="holeGrid" type="GridContainer" parent="autoBuildings/VBoxContainer" unique_id=1994171865]
+layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = -20
+columns = 4
+
+[node name="cat_Bread_Grid" type="GridContainer" parent="autoBuildings/VBoxContainer" unique_id=1308541632]
+layout_mode = 2
+columns = 4
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=195761051]
+stream = ExtResource("22_37s47")
+autoplay = true
+
+[connection signal="mouse_entered" from="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength/strengthUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength/strengthUpgrade" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength/strengthUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength/strengthUpgrade" method="_on_mouse_exited"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength/strengthUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/turningStrength/strengthUpgrade" method="_on_pressed"]
+[connection signal="mouse_entered" from="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount/engineerUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount/engineerUpgrade" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount/engineerUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount/engineerUpgrade" method="_on_mouse_exited"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount/engineerUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/engineerAmount/engineerUpgrade" method="_on_pressed"]
+[connection signal="mouse_entered" from="Scrollbar/UI/ScrollContainer/VBoxContainer/machine/machinesUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/machine/machinesUpgrade" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Scrollbar/UI/ScrollContainer/VBoxContainer/machine/machinesUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/machine/machinesUpgrade" method="_on_mouse_exited"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/machine/machinesUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/machine/machinesUpgrade" method="_on_pressed"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/Hamster/hamsterUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/Hamster/hamsterUpgrade" method="_on_pressed"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/Temple/templesUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/Temple/templesUpgrade" method="_on_pressed"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/Tornado/tornadoUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/Tornado/tornadoUpgrade" method="_on_pressed"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/BlackHole/holeUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/BlackHole/holeUpgrade" method="_on_pressed"]
+[connection signal="pressed" from="Scrollbar/UI/ScrollContainer/VBoxContainer/cat+Bread/catBreadUpgrade" to="Scrollbar/UI/ScrollContainer/VBoxContainer/cat+Bread/catBreadUpgrade" method="_on_pressed"]
+[connection signal="pressed" from="Crank/TextureButton" to="Crank" method="_on_texture_button_pressed"]

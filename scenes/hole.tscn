@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://88i4un2d0uro"]
+
+[ext_resource type="Script" uid="uid://cngmetfisafd8" path="res://scripts/hole.gd" id="1_iyxdx"]
+[ext_resource type="Texture2D" uid="uid://benbr74ypd6u6" path="res://sprites/blih hih with hekagon.png" id="2_a2ebe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_spnof"]
+atlas = ExtResource("2_a2ebe")
+region = Rect2(0, 0, 1050, 442)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l3bu8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_spnof")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="hole" type="Node2D" unique_id=975969944]
+script = ExtResource("1_iyxdx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1191535677]
+position = Vector2(49, 49)
+scale = Vector2(0.07579639, 0.07579639)
+sprite_frames = SubResource("SpriteFrames_l3bu8")
+animation = &"idle"
